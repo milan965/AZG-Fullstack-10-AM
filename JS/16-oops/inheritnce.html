@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+
+
+        // class Animal{
+        //     eat(){
+        //         console.log("animal is  eatting");
+                
+        //     }
+        // }
+
+        // class Dog extends Animal{
+        //     bark(){
+        //         console.log("dog is barking");
+                
+        //     }
+        // }
+
+        // class Puppy extends Animal{
+        //     play(){
+        //         console.log("playing");
+                
+        //     }
+        // }
+
+
+        // let d = new Dog
+        // d.bark()
+        // d.eat()
+
+        // let p = new Puppy
+        // p.eat()
+        // p.play();
+
+        // class Person{
+        //     constructor(name){
+        //         this.name = name
+        //     }
+        // }
+        // class Students extends Person{
+        //     constructor(name,course){
+        //         super(name)
+        //         this.course = course
+        //     }
+        // }
+        // let s = new Students("amit","js")
+        // console.log(s.name);
+        // console.log(s.course);
+
+
+        class Animal{
+            sound(){
+                console.log("Animal is sound");   
+            }
+        }
+        class Dog extends Animal{
+            bark(){
+                super.sound()
+            }
+        }
+
+        let d = new Dog
+        d.bark()
+        
+        
+
+
+        
+        
+
+    </script>
+
+</body>
+</html>

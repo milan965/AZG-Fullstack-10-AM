@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+        // Write a JavaScript program that creates a class called 'Shape'
+        // with a method to calculate the area. Create two subclasses, 'Circle'
+        // and 'Triangle', that inherit from the 'Shape' class and override the
+        // area calculation method. Create an instance of the 'Circle' class
+        // and calculate its area. Similarly, do the same for the 'Triangle' class.
+
+        class Shape{
+            calculateArea(){}
+        }
+
+        class Circle extends Shape{
+            constructor(r){
+                super()
+                this.radius = r
+            }
+            calculateArea(){
+                return 3.14 * this.radius *  this.radius
+            }
+        }
+
+        class Triangle extends Shape{
+            constructor(b,h){
+                super()
+                this.base = b
+                this.height = h
+            }
+
+            calculateArea(){
+                return  0.5 * this.base * this.height
+            }
+        }
+
+        let c = new Circle(2)
+        console.log(c.calculateArea());
+
+        let t = new Triangle(2,4)
+        console.log(t.calculateArea());
+        
+        
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+
+
+        // class Animal{
+        //     sound(){
+        //         console.log("Animal Sound");
+                
+        //     }
+        // }
+        // class Dog extends Animal{
+        //     sound(){
+        //         console.log("Woof woof");
+                
+        //     }
+        // }
+        // let d = [new Animal,new Dog] 
+        // d.map((v)=>{
+        //     v.sound()
+        // })
+
+        class ATM{
+            #balance=5000
+
+            checkBalance(){
+                return this.#balance
+            }
+
+            withDraw(amt){
+                if(amt <= this.#balance){
+                    this.#balance -= amt
+                    console.log("withdraw successfull");   
+                }else{
+                    console.log("Insuffience balance");
+                    
+                }
+            }
+
+        }
+
+        let at = new ATM
+       console.log(`Balance :- ${at.checkBalance()}`);
+       at.withDraw(1000)
+       console.log(`Balance :- ${at.checkBalance()}`);
+       at.withDraw(1000)
+       console.log(`Balance :- ${at.checkBalance()}`);
+       at.withDraw(4000)
+
+
+
+    </script>
+
+</body>
+</html>
