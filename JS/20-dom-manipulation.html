@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <div id="root"></div>
+
+    <button id="add">Add</button>
+
+    <script>
+
+        let root = document.getElementById('root')
+        let  btn = document.getElementById('add')
+
+
+        btn.addEventListener('click',()=>{
+            let p = document.createElement('p')
+            p.innerText = "Hello"
+            p.style.color = "red"
+
+            let ul = document.createElement('ul')
+
+            let li1 = document.createElement('li')
+            let li2 = document.createElement('li')
+            let li3 = document.createElement('li')
+
+           
+            li1.innerHTML = "HTML <br/><button onclick='this.parentElement.remove()'>Remove</button>"
+            li2.innerText="Course"
+            li3.innerText="Js"
+            ul.appendChild(li1)
+            ul.appendChild(li2)
+            ul.appendChild(li3)
+
+            root.appendChild(p)
+            root.appendChild(ul)
+
+
+        })
+
+      
+            
+        
+
+
+
+    </script>
+
+</body>
+</html>
